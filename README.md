@@ -1,1 +1,1 @@
-# This is just a academic repo where I will be uploading my Level-1, Term-1 resources and notes. Yea, that's it for now!
+# This is just a academic repo where I will be uploading my Level-1, Term-1 resources and notes.
